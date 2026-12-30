@@ -1,0 +1,17 @@
+<img id="pic" src="cat.png" alt="Кот" style="position: absolute; left: 0; top: 0;">
+<script>
+  const pic = document.getElementById("pic");
+  pic.addEventListener("pointerdown", (e) => {
+    const dx = e.clientX - pic.offsetLeft;
+    const dy = e.clientY - pic.offsetTop;
+    const move = (ev) => {
+      pic.style.left = ev.clientX - dx + "px";
+      pic.style.top = ev.clientY - dy + "px";
+    };
+    document.addEventListener("pointermove", move);
+    document.addEventListener("pointerup", () => {
+      document.removeEventListener("pointermove", move);
+    }, { once: true });
+    e.preventDefault();
+  });
+</script>
