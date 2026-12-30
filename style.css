@@ -1,14 +1,14 @@
 .body {
-  min-height: 1200px;
+  min-height: 380px;
 }
 .box{
 position: relative;
-height: 1200px;
+height: 380px;
 width: 500px;
 }
 .pin {
   position: absolute;
-  top: 400px;
-  left: 500px;
+  top: 200px;
+  left: 800px;
   color: white;
 }
