@@ -18,3 +18,9 @@ width: 500px;
   left: 1000px;
   color: white;
 }
+.pin_2 {
+  position: absolute;
+  top: 1000px;
+  left: 10000px;
+  color: white;
+}
