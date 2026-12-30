@@ -1,9 +1,9 @@
 .body {
-  min-height: 300px;
+  min-height: 100px;
 }
 .box{
 position: relative;
-height: 300px;
+height: 100px;
 width: 500px;
 }
 .pin {
