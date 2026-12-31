@@ -3,12 +3,15 @@
   min-height: 380px;
   font-size: 36px;
 }
+header h1 {
+font-size: 72px
+}
 header a { font-size: 36px;
        
 }
 .box{
 position: relative;
-height: 380px;
+height: 190px;
 width: 500px;
 }
 .pin {
