@@ -46,3 +46,7 @@ text_gap {
   top: 180px;
   left: 540px;
 }
+.center-img {
+  display: block;
+  margin: 0 auto;
+}
