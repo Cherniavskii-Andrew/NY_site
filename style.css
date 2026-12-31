@@ -1,6 +1,7 @@
 .body {
   /*max-width: 3000px*/
   min-height: 380px;
+  font-size: 24px;
 }
 .box{
 position: relative;
