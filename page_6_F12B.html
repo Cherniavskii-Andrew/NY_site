@@ -9,11 +9,29 @@
 
 <body>
   <header>
-    <h1>Возьмите следующий интеграл: <math  xmlns="http://w3.org">
-  <mo>∫</mo>
-  <msqrt>
-    <mi>x</mi>
-  </msqrt>
+    <h1>Возьмите следующий интеграл: <math xmlns="http://w3.org" display="block">
+  <msubsup>
+    <mo>&#x222B;</mo> <!-- Знак интеграла ∫ -->
+    <mrow>
+      <mo>-</mo>
+      <mi>&#x221E;</mi> <!-- Бесконечность ∞ -->
+    </mrow>
+    <mrow>
+      <mo>+</mo>
+      <mi>&#x221E;</mi>
+    </mrow>
+  </msubsup>
+  <msup>
+    <mi>e</mi>
+    <mrow>
+      <mo>-</mo>
+      <msup>
+        <mi>x</mi>
+        <mn>2</mn>
+      </msup>
+    </mrow>
+  </msup>
+  <mspace width="0.2em"/>
   <mi>d</mi>
   <mi>x</mi>
 </math></h1>
