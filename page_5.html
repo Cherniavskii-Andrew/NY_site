@@ -12,18 +12,17 @@
   </header>
   <audio id="sound" src="sound.mp3" preload="auto"></audio>
 
-<button type="button" onclick="playSound()" style="border: none; background: none; padding: 0; cursor: pointer;">
+/*<button type="button" onclick="playSound()" style="border: none; background: none; padding: 0; cursor: pointer;">
   <img id="pic" src="cat.jpeg" alt="Кот">
-</button>
+</button>*/
 <img id="pic" src="cat.jpeg" alt="Кот" style="position: absolute; left: 540px; top: 60px;">
-<script>
+
+  <script>
   const pic = document.getElementById("pic");
-  function playSound() {
-    const audio = document.getElementById('sound');
-    audio.currentTime = 0; // сбрасывает на начало при повторном касании
-    audio.play();
-  }
+     const audio = new Audio('sound.mp3');
   pic.addEventListener("pointerdown", (e) => {
+     audio.currentTime = 0; // сбрасывает на начало при повторном касании
+    audio.play();
     const dx = e.clientX - pic.offsetLeft;
     const dy = e.clientY - pic.offsetTop;
     const move = (ev) => {
